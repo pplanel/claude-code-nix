@@ -1,25 +1,25 @@
 {
-  "version": "2.1.346",
+  "version": "2.1.347",
   "platforms": {
     "darwin-arm64": {
       "binary": "claude",
-      "checksum": "65f4f3b6c732e4207d2aec33a56242f7d56174de531c76ac7ac5af402dc62136",
-      "size": 319535184
+      "checksum": "5dc9dac5dede526b8c9fc7b8cceebc3c8b731f0bf705ba59b569897412894e57",
+      "size": 325017088
     },
     "darwin-x64": {
       "binary": "claude",
-      "checksum": "f82a20200d901a49b42fcfba618eabcce33c6f51858f96220ab3c6634bc63fba",
-      "size": 298533872
+      "checksum": "39cf563e114bd99f1fddda6e12cd0732e2ca608aceafbe345ecfd48449dbea48",
+      "size": 305036640
     },
     "linux-arm64": {
       "binary": "claude",
-      "checksum": "da5e5a2b886c5d1322ceaeb7f187007f7fb43bed5420e570d8de7f136d2f9efb",
-      "size": 327739136
+      "checksum": "de4bc35db98b4fe09ebfb22ef405aa2f713b6fb51789540b82af90d765c34874",
+      "size": 335341208
     },
     "linux-x64": {
       "binary": "claude",
-      "checksum": "b76dfbed1b73751a5485bb8d44ea15325854909ac82010a77143b6210c220d06",
-      "size": 305488744
+      "checksum": "4e4eea994ca6eb684ac161b897e1871aa286d900b57cd7a0a813c96cdc394fb9",
+      "size": 313025280
     }
   }
 }
